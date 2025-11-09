@@ -1,0 +1,147 @@
+Overall rank,Country,Happiness Score,GDP per capita
+145,Afghanistan,3.632,0.332
+112,Albania,4.586,0.916
+84,Algeria,5.295,0.979
+29,Argentina,6.388,1.073
+129,Armenia,4.321,0.816
+10,Australia,7.272,1.34
+12,Austria,7.139,1.341
+87,Azerbaijan,5.201,1.024
+43,Bahrain,6.105,1.338
+115,Bangladesh,4.5,0.532
+73,Belarus,5.483,1.039
+16,Belgium,6.927,1.324
+136,Benin,4.141,0.378
+97,Bhutan,5.082,0.796
+62,Bolivia,5.752,0.751
+93,Bosnia and Herzegovina,5.129,0.915
+146,Botswana,3.59,1.017
+28,Brazil,6.419,0.986
+100,Bulgaria,4.933,1.054
+121,Burkina Faso,4.424,0.314
+156,Burundi,2.905,0.091
+120,Cambodia,4.433,0.549
+99,Cameroon,4.975,0.535
+7,Canada,7.328,1.33
+131,Chad,4.301,0.358
+25,Chile,6.476,1.131
+86,China,5.246,0.989
+37,Colombia,6.26,0.96
+114,Congo (Brazzaville),4.559,0.682
+132,Congo (Kinshasa),4.245,0.069
+13,Costa Rica,7.072,1.01
+82,Croatia,5.321,1.115
+61,Cyprus,5.762,1.229
+21,Czech Republic,6.711,1.233
+3,Denmark,7.555,1.351
+83,Dominican Republic,5.302,0.982
+48,Ecuador,5.973,0.889
+122,Egypt,4.419,0.885
+40,El Salvador,6.167,0.806
+63,Estonia,5.739,1.2
+127,Ethiopia,4.35,0.308
+1,Finland,7.632,1.305
+23,France,6.489,1.293
+103,Gabon,4.758,1.036
+128,Georgia,4.34,0.853
+15,Germany,6.965,1.34
+108,Ghana,4.657,0.592
+79,Greece,5.358,1.154
+30,Guatemala,6.382,0.781
+140,Guinea,3.964,0.344
+148,Haiti,3.582,0.315
+72,Honduras,5.504,0.62
+76,Hong Kong,5.43,1.405
+69,Hungary,5.62,1.171
+4,Iceland,7.495,1.343
+133,India,4.19,0.721
+96,Indonesia,5.093,0.899
+106,Iran,4.707,1.059
+117,Iraq,4.456,1.01
+14,Ireland,6.977,1.448
+19,Israel,6.814,1.301
+47,Italy,6,1.264
+107,Ivory Coast,4.671,0.541
+56,Jamaica,5.89,0.819
+54,Japan,5.915,1.294
+90,Jordan,5.161,0.822
+60,Kazakhstan,5.79,1.143
+124,Kenya,4.41,0.493
+66,Kosovo,5.662,0.855
+45,Kuwait,6.083,1.474
+92,Kyrgyzstan,5.131,0.53
+53,Latvia,5.933,1.148
+80,Lebanon,5.358,0.965
+149,Liberia,3.495,0.076
+70,Libya,5.566,0.985
+50,Lithuania,5.952,1.197
+17,Luxembourg,6.91,1.576
+89,Macedonia,5.185,0.959
+143,Madagascar,3.774,0.262
+147,Malawi,3.587,0.186
+35,Malaysia,6.322,1.161
+118,Mali,4.447,0.37
+22,Malta,6.627,1.27
+126,Mauritania,4.356,0.557
+55,Mauritius,5.891,1.09
+24,Mexico,6.488,1.038
+67,Moldova,5.64,0.657
+94,Mongolia,5.125,0.914
+81,Montenegro,5.347,1.017
+85,Morocco,5.254,0.779
+130,Myanmar,4.308,0.682
+101,Nepal,4.88,0.425
+6,Netherlands,7.441,1.361
+8,New Zealand,7.324,1.268
+41,Nicaragua,6.141,0.668
+134,Niger,4.166,0.131
+91,Nigeria,5.155,0.689
+58,North Cyprus,5.835,1.229
+2,Norway,7.594,1.456
+75,Pakistan,5.472,0.652
+104,Palestinian Territories,4.743,0.642
+27,Panama,6.43,1.112
+64,Paraguay,5.681,0.835
+65,Peru,5.663,0.934
+71,Philippines,5.524,0.775
+42,Poland,6.123,1.176
+77,Portugal,5.41,1.188
+32,Qatar,6.374,1.649
+52,Romania,5.945,1.116
+59,Russia,5.81,1.151
+151,Rwanda,3.408,0.332
+33,Saudi Arabia,6.371,1.379
+109,Senegal,4.631,0.429
+78,Serbia,5.398,0.975
+113,Sierra Leone,4.571,0.256
+34,Singapore,6.343,1.529
+39,Slovakia,6.173,1.21
+51,Slovenia,5.948,1.219
+105,South Africa,4.724,0.94
+57,South Korea,5.875,1.266
+36,Spain,6.31,1.251
+116,Sri Lanka,4.471,0.918
+9,Sweden,7.314,1.355
+5,Switzerland,7.487,1.42
+150,Syria,3.462,0.689
+26,Taiwan,6.441,1.365
+88,Tajikistan,5.199,0.474
+153,Tanzania,3.303,0.455
+46,Thailand,6.072,1.016
+139,Togo,3.999,0.259
+38,Trinidad and Tobago,6.192,1.223
+111,Tunisia,4.592,0.9
+74,Turkey,5.483,1.148
+68,Turkmenistan,5.636,1.016
+135,Uganda,4.161,0.322
+138,Ukraine,4.103,0.793
+20,United Arab Emirates,6.774,2.096
+11,United Kingdom,7.19,1.244
+18,United States,6.886,1.398
+31,Uruguay,6.379,1.093
+44,Uzbekistan,6.096,0.719
+102,Venezuela,4.806,0.996
+95,Vietnam,5.103,0.715
+152,Yemen,3.355,0.442
+125,Zambia,4.377,0.562
+144,Zimbabwe,3.692,0.357

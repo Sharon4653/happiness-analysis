@@ -1,0 +1,147 @@
+Country,Region,Happiness Rank,Happiness Score,Economy (GDP per Capita)
+Afghanistan,Southern Asia,154,3.36,0.38227
+Albania,Central and Eastern Europe,109,4.655,0.9553
+Algeria,Middle East and Northern Africa,38,6.355,1.05266
+Argentina,Latin America and Caribbean,26,6.65,1.15137
+Armenia,Central and Eastern Europe,121,4.36,0.86086
+Australia,Australia and New Zealand,9,7.313,1.44443
+Austria,Western Europe,12,7.119,1.45038
+Azerbaijan,Central and Eastern Europe,81,5.291,1.12373
+Bahrain,Middle East and Northern Africa,42,6.218,1.44024
+Bangladesh,Southern Asia,110,4.643,0.54177
+Belarus,Central and Eastern Europe,61,5.802,1.13062
+Belgium,Western Europe,18,6.929,1.42539
+Benin,Sub-Saharan Africa,153,3.484,0.39499
+Bhutan,Southern Asia,84,5.196,0.8527
+Bolivia,Latin America and Caribbean,59,5.822,0.79422
+Bosnia and Herzegovina,Central and Eastern Europe,87,5.163,0.93383
+Botswana,Sub-Saharan Africa,137,3.974,1.09426
+Brazil,Latin America and Caribbean,17,6.952,1.08754
+Bulgaria,Central and Eastern Europe,129,4.217,1.11306
+Burkina Faso,Sub-Saharan Africa,145,3.739,0.31995
+Burundi,Sub-Saharan Africa,157,2.905,0.06831
+Cambodia,Southeastern Asia,140,3.907,0.55604
+Cameroon,Sub-Saharan Africa,114,4.513,0.52497
+Canada,North America,6,7.404,1.44015
+Chad,Sub-Saharan Africa,144,3.763,0.42214
+Chile,Latin America and Caribbean,24,6.705,1.2167
+China,Eastern Asia,83,5.245,1.0278
+Colombia,Latin America and Caribbean,31,6.481,1.03032
+Congo (Brazzaville),Sub-Saharan Africa,127,4.236,0.77109
+Congo (Kinshasa),Sub-Saharan Africa,125,4.272,0.05661
+Costa Rica,Latin America and Caribbean,14,7.087,1.06879
+Croatia,Central and Eastern Europe,74,5.488,1.18649
+Cyprus,Western Europe,69,5.546,1.31857
+Czech Republic,Central and Eastern Europe,27,6.596,1.30915
+Denmark,Western Europe,1,7.526,1.44178
+Dominican Republic,Latin America and Caribbean,89,5.155,1.02787
+Ecuador,Latin America and Caribbean,51,5.976,0.97306
+Egypt,Middle East and Northern Africa,120,4.362,0.95395
+El Salvador,Latin America and Caribbean,46,6.068,0.8737
+Estonia,Central and Eastern Europe,72,5.517,1.27964
+Ethiopia,Sub-Saharan Africa,115,4.508,0.29283
+Finland,Western Europe,5,7.413,1.40598
+France,Western Europe,32,6.478,1.39488
+Gabon,Sub-Saharan Africa,134,4.121,1.15851
+Georgia,Central and Eastern Europe,126,4.252,0.83792
+Germany,Western Europe,16,6.994,1.44787
+Ghana,Sub-Saharan Africa,124,4.276,0.63107
+Greece,Western Europe,99,5.033,1.24886
+Guatemala,Latin America and Caribbean,39,6.324,0.83454
+Guinea,Sub-Saharan Africa,151,3.607,0.22415
+Haiti,Latin America and Caribbean,136,4.028,0.34097
+Honduras,Latin America and Caribbean,104,4.871,0.69429
+Hong Kong,Eastern Asia,75,5.458,1.5107
+Hungary,Central and Eastern Europe,91,5.145,1.24142
+Iceland,Western Europe,3,7.501,1.42666
+India,Southern Asia,118,4.404,0.74036
+Indonesia,Southeastern Asia,79,5.314,0.95104
+Iran,Middle East and Northern Africa,105,4.813,1.11758
+Iraq,Middle East and Northern Africa,112,4.575,1.07474
+Ireland,Western Europe,19,6.907,1.48341
+Israel,Middle East and Northern Africa,11,7.267,1.33766
+Italy,Western Europe,50,5.977,1.35495
+Ivory Coast,Sub-Saharan Africa,139,3.916,0.55507
+Jamaica,Latin America and Caribbean,73,5.51,0.89333
+Japan,Eastern Asia,53,5.921,1.38007
+Jordan,Middle East and Northern Africa,80,5.303,0.99673
+Kazakhstan,Central and Eastern Europe,54,5.919,1.22943
+Kenya,Sub-Saharan Africa,122,4.356,0.52267
+Kosovo,Central and Eastern Europe,77,5.401,0.90145
+Kuwait,Middle East and Northern Africa,41,6.239,1.61714
+Kyrgyzstan,Central and Eastern Europe,85,5.185,0.56044
+Latvia,Central and Eastern Europe,68,5.56,1.21788
+Lebanon,Middle East and Northern Africa,93,5.129,1.12268
+Liberia,Sub-Saharan Africa,150,3.622,0.10706
+Libya,Middle East and Northern Africa,67,5.615,1.06688
+Lithuania,Central and Eastern Europe,60,5.813,1.2692
+Luxembourg,Western Europe,20,6.871,1.69752
+Macedonia,Central and Eastern Europe,95,5.121,1.0193
+Madagascar,Sub-Saharan Africa,148,3.695,0.27954
+Malawi,Sub-Saharan Africa,132,4.156,0.08709
+Malaysia,Southeastern Asia,47,6.005,1.25142
+Mali,Sub-Saharan Africa,135,4.073,0.31292
+Malta,Western Europe,30,6.488,1.30782
+Mauritania,Sub-Saharan Africa,130,4.201,0.61391
+Mauritius,Sub-Saharan Africa,66,5.648,1.14372
+Mexico,Latin America and Caribbean,21,6.778,1.11508
+Moldova,Central and Eastern Europe,55,5.897,0.69177
+Mongolia,Eastern Asia,101,4.907,0.98853
+Montenegro,Central and Eastern Europe,88,5.161,1.07838
+Morocco,Middle East and Northern Africa,90,5.151,0.84058
+Myanmar,Southeastern Asia,119,4.395,0.34112
+Nepal,Southern Asia,107,4.793,0.44626
+Netherlands,Western Europe,7,7.339,1.46468
+New Zealand,Australia and New Zealand,8,7.334,1.36066
+Nicaragua,Latin America and Caribbean,48,5.992,0.69384
+Niger,Sub-Saharan Africa,142,3.856,0.1327
+Nigeria,Sub-Saharan Africa,103,4.875,0.75216
+North Cyprus,Western Europe,62,5.771,1.31141
+Norway,Western Europe,4,7.498,1.57744
+Pakistan,Southern Asia,92,5.132,0.68816
+Palestinian Territories,Middle East and Northern Africa,108,4.754,0.67024
+Panama,Latin America and Caribbean,25,6.701,1.18306
+Paraguay,Latin America and Caribbean,70,5.538,0.89373
+Peru,Latin America and Caribbean,64,5.743,0.99602
+Philippines,Southeastern Asia,82,5.279,0.81217
+Poland,Central and Eastern Europe,57,5.835,1.24585
+Portugal,Western Europe,94,5.123,1.27607
+Qatar,Middle East and Northern Africa,36,6.375,1.82427
+Romania,Central and Eastern Europe,71,5.528,1.1697
+Russia,Central and Eastern Europe,56,5.856,1.23228
+Rwanda,Sub-Saharan Africa,152,3.515,0.32846
+Saudi Arabia,Middle East and Northern Africa,34,6.379,1.48953
+Senegal,Sub-Saharan Africa,128,4.219,0.44314
+Serbia,Central and Eastern Europe,86,5.177,1.03437
+Sierra Leone,Sub-Saharan Africa,111,4.635,0.36485
+Singapore,Southeastern Asia,22,6.739,1.64555
+Slovakia,Central and Eastern Europe,45,6.078,1.27973
+Slovenia,Central and Eastern Europe,63,5.768,1.29947
+South Africa,Sub-Saharan Africa,116,4.459,1.02416
+South Korea,Eastern Asia,57,5.835,1.35948
+Spain,Western Europe,37,6.361,1.34253
+Sri Lanka,Southern Asia,117,4.415,0.97318
+Sweden,Western Europe,10,7.291,1.45181
+Switzerland,Western Europe,2,7.509,1.52733
+Syria,Middle East and Northern Africa,156,3.069,0.74719
+Taiwan,Eastern Asia,34,6.379,1.39729
+Tajikistan,Central and Eastern Europe,100,4.996,0.48835
+Tanzania,Sub-Saharan Africa,149,3.666,0.47155
+Thailand,Southeastern Asia,33,6.474,1.0893
+Togo,Sub-Saharan Africa,155,3.303,0.28123
+Trinidad and Tobago,Latin America and Caribbean,43,6.168,1.32572
+Tunisia,Middle East and Northern Africa,98,5.045,0.97724
+Turkey,Middle East and Northern Africa,78,5.389,1.16492
+Turkmenistan,Central and Eastern Europe,65,5.658,1.08017
+Uganda,Sub-Saharan Africa,145,3.739,0.34719
+Ukraine,Central and Eastern Europe,123,4.324,0.87287
+United Arab Emirates,Middle East and Northern Africa,28,6.573,1.57352
+United Kingdom,Western Europe,23,6.725,1.40283
+United States,North America,13,7.104,1.50796
+Uruguay,Latin America and Caribbean,29,6.545,1.18157
+Uzbekistan,Central and Eastern Europe,49,5.987,0.73591
+Venezuela,Latin America and Caribbean,44,6.084,1.13367
+Vietnam,Southeastern Asia,96,5.061,0.74037
+Yemen,Middle East and Northern Africa,147,3.724,0.57939
+Zambia,Sub-Saharan Africa,106,4.795,0.61202
+Zimbabwe,Sub-Saharan Africa,131,4.193,0.35041
